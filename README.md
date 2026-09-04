@@ -237,16 +237,4 @@ MetaMark includes a **Meta-Token–based reward mechanism** to drive **user enga
 
 ---
 
-## 📚 Demo 
-
-* 🎥 **Live Demo:** [https://youtu.be/xZJdHqtpcVk](https://youtu.be/xZJdHqtpcVk)
-
----
-
-## 👨‍💻 Team
-
-**Team Code Nirvana**
-Smart India Hackathon 2025
-
----
 
