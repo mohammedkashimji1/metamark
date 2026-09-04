@@ -4,9 +4,6 @@
 
 ## AI-Driven Automated Legal Metrology Compliance Checker
 
-**Smart India Hackathon 2025 – Winning Solution**
-**Team Code Nirvana**
-
 ---
 
 ## 📌 Overview
