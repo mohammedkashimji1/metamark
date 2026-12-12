@@ -6,6 +6,21 @@
 
 ---
 
+
+## Team attribution and my contribution
+
+MetaMark is a collaborative team project, forked from [A-B-D-01/metamark](https://github.com/A-B-D-01/metamark).
+
+**Mohammed Kashimji — QA / DevOps Developer**
+
+- Worked on GitHub Actions CI for frontend and backend.
+- Prepared QA test-scenario checklists and deployment documentation for the frontend, backend and MySQL.
+- Contributed software-only demo documentation.
+
+All original team contributions remain credited to their respective authors.
+
+---
+
 ## 📌 Overview
 
 **MetaMark** is an **AI-driven compliance verification system** designed to automatically validate **Legal Metrology declarations on e-commerce platforms**.
